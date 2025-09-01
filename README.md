@@ -5,7 +5,7 @@
 
 [CurseForge page](https://www.curseforge.com/minecraft/bukkit-plugins/beaconwaypoints)
 
-Supports versions 1.14-1.20.6
+Supports versions 1.14-1.21.8
 
 This plugin uses bStats.
 
